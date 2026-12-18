@@ -35,7 +35,7 @@ jobs:
           python-version: "3.14"
 
       - name: Set up uv
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
 
       - name: Sync dependencies
         run: uv sync --locked
@@ -59,4 +59,4 @@ jobs:
           persist-credentials: false
 
       - name: Run zizmor
-        uses: its-me/action.zizmor@392b0dc19f1522c07e51606686176c0fbff54750 # v1.0.6
+        uses: its-me/action.zizmor@f71a77a8a3ad1d3be1abc5a998b73945a4c7aee8 # v1.0.7
