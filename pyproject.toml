@@ -20,10 +20,13 @@ classifiers = [
     "Programming Language :: Python :: Implementation :: CPython",
     "Programming Language :: Python :: Implementation :: PyPy",
 ]
+dependencies = [
+    "click>=8.5.1",
+]
 
 [dependency-groups]
 dev = [
-    "click>=8.5.1", # For CLI tests
+    # For CLI tests
     "poethepoet>=0.49.0",
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
@@ -34,9 +37,7 @@ dev = [
 ]
 
 [project.optional-dependencies]
-cli = [
-    "click>=8.5.1",
-]
+cli = []
 
 [project.scripts]
 base32 = "base32.cli:base32"
